@@ -1,6 +1,13 @@
 {
   "posts": [
     {
+      "slug": "safari-sidebar-button",
+      "title": "Safari's Sidebar Button Doesn't Fit in the Sidebar",
+      "date": "12/30/2026",
+      "excerpt": "I turned on vertical tabs in Safari and now one button has a foot in the tab strip and a foot out. Here's what's wrong with it, and how I'd fix it.",
+      "image": "photos/safari-sidebar-button.webp"
+    },
+    {
       "slug": "fafo",
       "title": "F*ck Around & Find Out 101",
       "date": "09/30/2026",
